@@ -1,0 +1,12 @@
+
+body{margin:0;font-family:Arial;background:#0f172a;color:#e2e8f0}
+.app{max-width:500px;margin:auto;padding:20px}
+h1{text-align:center;color:#38bdf8}
+button{width:100%;padding:12px;margin:8px 0;border:none;border-radius:10px;background:#1e293b;color:#fff}
+button:hover{background:#334155}
+.screen{display:none}
+.screen.active{display:block}
+.card{background:#1e293b;padding:20px;border-radius:15px;text-align:center}
+.hidden{display:none}
+#answers button.correct{background:green}
+#answers button.wrong{background:red}

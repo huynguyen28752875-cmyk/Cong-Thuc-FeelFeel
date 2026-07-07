@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pha Chế Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+<div id="home" class="screen active">
+<h1>☕ PHA CHẾ QUIZ</h1>
+<button onclick="startQuiz()">📝 Trắc nghiệm</button>
+<button onclick="startFlashcard()">🃏 Flashcard</button>
+<button onclick="startStudy()">📚 Học công thức</button>
+<button onclick="showStats()">📊 Thống kê</button>
+</div>
+
+<div id="quiz" class="screen">
+<h2 id="question"></h2>
+<div id="answers"></div>
+<button onclick="nextQuestion()">➡ Tiếp theo</button>
+<button onclick="backHome()">🏠 Home</button>
+<p id="progress"></p>
+</div>
+
+<div id="flashcard" class="screen">
+<div class="card" onclick="flipCard()">
+<h2 id="cardFront"></h2>
+<p id="cardBack" class="hidden"></p>
+</div>
+<button onclick="nextCard()">➡ Tiếp</button>
+<button onclick="backHome()">🏠 Home</button>
+</div>
+
+<div id="study" class="screen">
+<h2>📚 Học công thức</h2>
+<div id="studyList"></div>
+<button onclick="backHome()">🏠 Home</button>
+</div>
+
+<div id="stats" class="screen">
+<h2>📊 Thống kê</h2>
+<p id="score"></p>
+<button onclick="backHome()">🏠 Home</button>
+</div>
+
+<script src="script.js"></script>
+</div>
+</body>
+</html>
